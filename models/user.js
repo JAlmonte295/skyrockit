@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-const applicationSchema = mongoose.Schema({
+const applicationSchema = new mongoose.Schema({
   // properties of applications
   company: {
     type: String,
@@ -18,7 +18,7 @@ const applicationSchema = mongoose.Schema({
   },
   status: {
     type: String,
-    enum: ['interested', 'applied', 'rejected', 'interviewed', 'hired']
+    enum: ['interested', 'applied', 'rejected', 'interviewed', 'hired', 'accepted']
   },
 });
 
