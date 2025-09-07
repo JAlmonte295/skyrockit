@@ -58,6 +58,7 @@ router.get('/:applicationId', async (req, res) => {
     // Render the show view, passing the application data in the context object
     res.render('applications/show.ejs', {
       application: application,
+      user: currentUser,
     });
   } catch (error) {
     // If any errors, log them and redirect back home
